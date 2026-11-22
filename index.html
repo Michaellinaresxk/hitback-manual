@@ -1,0 +1,1541 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HITBACK — Manual de Usuario</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=Sora:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════
+     PORTADA
+════════════════════════════════════════ -->
+    <section class="cover">
+      <div class="cover-bg-text">HB</div>
+
+      <div class="cover-top">
+        <div class="cover-tag">Guía de la gira · Manual de usuario</div>
+        <div class="cover-players">
+          2 – 8 Jugadores<br />+ app y conexión al servidor
+        </div>
+      </div>
+
+      <div class="cover-main">
+        <div class="cover-eyebrow">Tu carrera. Tu ruta. Tu World Tour.</div>
+        <div class="cover-title">HIT<span>BACK</span></div>
+        <div class="cover-tagline">
+          De los clubs underground al escenario principal.<br />
+          Gana rondas, descubre nuevas ciudades y construye<br />
+          tu propia carrera musical, parada a parada.
+        </div>
+      </div>
+
+      <figure class="cover-photo">
+        <img
+          src="images/live-crowd.jpg"
+          alt="Público disfrutando de un concierto en directo"
+          fetchpriority="high"
+        />
+        <figcaption>EN VIVO <span>·</span> LA GIRA EMPIEZA AQUÍ</figcaption>
+      </figure>
+
+      <div class="cover-tour" aria-label="Ruta World Tour en cuatro actos">
+        <div class="cover-tour-line"></div>
+        <div class="cover-tour-stop">
+          <span class="cover-tour-dot">01</span>
+          <span class="cover-tour-name">Underground</span>
+        </div>
+        <div class="cover-tour-stop">
+          <span class="cover-tour-dot">02</span>
+          <span class="cover-tour-name">The Buzz</span>
+        </div>
+        <div class="cover-tour-stop">
+          <span class="cover-tour-dot">03</span>
+          <span class="cover-tour-name">Going Global</span>
+        </div>
+        <div class="cover-tour-stop">
+          <span class="cover-tour-dot">04</span>
+          <span class="cover-tour-name">Headliner</span>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="cover-stat">
+          <div class="cover-stat-num">2–8</div>
+          <div class="cover-stat-label">Artistas en gira</div>
+        </div>
+        <div class="cover-stat">
+          <div class="cover-stat-num">22</div>
+          <div class="cover-stat-label">Posiciones de ruta</div>
+        </div>
+        <div class="cover-stat">
+          <div class="cover-stat-num">20</div>
+          <div class="cover-stat-label">Ciudades por ruta</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="page">
+      <!-- ═══════════════════════════════════════
+     1. DE QUÉ VA ESTO
+════════════════════════════════════════ -->
+      <section class="chapter chapter-intro">
+        <div class="chapter-num">01 / La gira</div>
+        <h2 class="chapter-title">Una carrera hacia el escenario principal</h2>
+
+        <p class="lead">
+          Cada participante emprende su propio <strong>World Tour</strong>:
+          empieza en escenarios underground, atraviesa cuatro actos y busca
+          convertirse en headliner. HITBACK es la experiencia musical que
+          impulsa esa carrera ronda tras ronda.
+        </p>
+
+        <p>
+          En cada parada suena una canción. Todos pueden responder; el Game
+          Master decide quién acertó y registra el resultado en la app. El
+          ganador suma puntos y avanza una posición en su ruta individual. La
+          ciudad de llegada cuenta una nueva parte de su historia y puede
+          activar un evento de gira.
+        </p>
+
+        <p>
+          Tu posición muestra cuánto has avanzado en la gira; los puntos miden
+          cómo te va en el juego. Son dos progresos distintos. La sesión tiene
+          como objetivo actual llegar a <strong>22 puntos</strong>: alcanzar la
+          última ciudad no termina por sí solo la partida.
+        </p>
+
+        <div class="callout gold">
+          <div class="callout-title">Tu Tour Manager</div>
+          <p>
+            Un jugador actúa como <strong>Tour Manager (Game Master)</strong>.
+            Es el árbitro neutral: controla el dispositivo, prepara el cartel,
+            lanza cada ronda, reproduce el audio, valida quién respondió
+            correctamente y gestiona eventos desde la app. Todos los artistas
+            pueden responder en cada parada.
+          </p>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     2. CONTENIDO
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">02 / Antes del primer show</div>
+        <h2 class="chapter-title">Prepara a tu banda</h2>
+
+        <div class="tokens" style="gap: 8px">
+          <div
+            class="token-row"
+            style="background: var(--bg); padding: 14px 20px"
+          >
+            <span class="route-mark" aria-hidden="true">01</span>
+            <div class="token-info">
+              <div class="token-name">World Tour en la app</div>
+              <p class="token-desc">
+                Cada jugador tiene una ruta de 22 posiciones: salida, 20 ciudades
+                y llegada. La app muestra cada aterrizaje; la ruta se envía al
+                backend al crear la sesión y se persiste en el snapshot.
+              </p>
+            </div>
+          </div>
+          <div
+            class="token-row"
+            style="background: var(--bg); padding: 14px 20px"
+          >
+            <span class="route-mark" aria-hidden="true">02</span>
+            <div class="token-info">
+              <div class="token-name">Reaction Cards</div>
+              <p class="token-desc">
+                💿 <strong>Vinilo</strong>: el GM registra la carta que el jugador
+                saca del mazo físico. 📡 <strong>Streaming</strong>: cada backstage
+                (cada 3 casillas) revela una carta virtual que se usa o se descarta
+                en el acto. No hay inventario.
+              </p>
+            </div>
+          </div>
+          <div
+            class="token-row"
+            style="background: var(--bg); padding: 14px 20px"
+          >
+            <span class="route-mark" aria-hidden="true">03</span>
+            <div class="token-info">
+              <div class="token-name">Power Cards QR</div>
+              <p class="token-desc">
+                Se pueden escanear desde el flujo de combo. El servidor valida
+                la carta y la asocia al inventario de la sesión.
+              </p>
+            </div>
+          </div>
+          <div
+            class="token-row"
+            style="background: var(--bg); padding: 14px 20px"
+          >
+            <span class="route-mark" aria-hidden="true">04</span>
+            <div class="token-info">
+              <div class="token-name">Tokens de apuesta</div>
+              <p class="token-desc">
+                Se apuestan antes del audio a partir de la ronda 2. La app
+                muestra los disponibles y el servidor registra su consumo.
+              </p>
+            </div>
+          </div>
+          <div
+            class="token-row"
+            style="background: var(--bg); padding: 14px 20px"
+          >
+            <span class="route-mark" aria-hidden="true">05</span>
+            <div class="token-info">
+              <div class="token-name">App HITBACK</div>
+              <p class="token-desc">
+                La controla el Game Master para configurar e iniciar la partida,
+                reproducir rondas, registrar respuestas y gestionar los efectos
+                disponibles. Necesita conexión con el servidor.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     3. EL TABLERO — WORLD TOUR
+════════════════════════════════════════ -->
+      <section class="chapter chapter-tour">
+        <div class="chapter-num">03 / El mapa de la gira</div>
+        <h2 class="chapter-title">World Tour</h2>
+
+        <p class="lead">
+          World Tour es una ruta individual de
+          <strong>22 posiciones</strong>: salida (0), 20 ciudades (1–20) y
+          llegada (21), divididas en cuatro actos. En una ronda normal, solo el
+          jugador que el Game Master declara ganador avanza una posición.
+        </p>
+
+        <p>
+          Al iniciar la partida, la app genera una ruta aleatoria independiente
+          para cada jugador, escogiendo cinco ciudades para cada acto. Las rutas
+          no se sincronizan con el servidor ni se recuperan al reiniciar la
+          aplicación; dos jugadores pueden visitar la misma ciudad.
+        </p>
+
+        <div class="callout gold">
+          <div class="callout-title">Tu carrera, parada a parada</div>
+          <p>
+            World Tour representa el crecimiento de tu carrera musical: empiezas
+            en una sala pequeña, pasas por escenarios cada vez más importantes y
+            terminas como cabeza de cartel. No es un tablero compartido ni un
+            mapa que se recorre libremente: cada jugador tiene su propia ruta y
+            avanza cuando gana una ronda.
+          </p>
+          <p>
+            Cada parada corresponde a una ciudad real y a un venue. Al
+            aterrizar, la app puede mostrar su nombre, ubicación, historia, dato
+            musical y tipo de casilla. El Game Master lee el evento, resuelve la
+            mecánica indicada si está implementada y pulsa continuar para volver
+            al juego.
+          </p>
+        </div>
+
+        <!-- 4 ACTS -->
+        <div style="margin-top: 32px">
+          <div class="act-block">
+            <div class="act-header">
+              <span class="act-number">Acto 1</span>
+              <span class="act-name">Underground</span>
+              <span class="act-desc">Casillas 1 – 5</span>
+            </div>
+            <p class="act-cities">
+              El comienzo de la gira: clubs pequeños, salas alternativas y
+              escenarios donde las bandas se ganan al primer público. Cada
+              partida selecciona cinco ciudades distintas de este acto.
+            </p>
+          </div>
+
+          <div class="act-block">
+            <div class="act-header">
+              <span class="act-number">Acto 2</span>
+              <span class="act-name">The Buzz</span>
+              <span class="act-desc">Casillas 6 – 10</span>
+            </div>
+            <p class="act-cities">
+              La banda empieza a llamar la atención. La ruta pasa por salas
+              reconocidas y escenarios de mayor aforo. Cada partida selecciona
+              cinco ciudades distintas de este acto.
+            </p>
+          </div>
+
+          <div class="act-block">
+            <div class="act-header">
+              <span class="act-number">Acto 3</span>
+              <span class="act-name">Going Global</span>
+              <span class="act-desc">Casillas 11 – 15</span>
+            </div>
+            <p class="act-cities">
+              La gira sale al mundo: aparecen venues y ciudades de alcance
+              internacional. Cada partida selecciona cinco ciudades distintas de
+              este acto.
+            </p>
+          </div>
+
+          <div class="act-block">
+            <div class="act-header">
+              <span class="act-number">Acto 4</span>
+              <span class="act-name">Headliner</span>
+              <span class="act-desc">Casillas 16 – 20</span>
+            </div>
+            <p class="act-cities">
+              La etapa de headliner: los escenarios más grandes y prestigiosos
+              de la ruta. Tras cinco paradas, alcanzas la posición final del
+              recorrido.
+            </p>
+          </div>
+        </div>
+
+        <div class="music-gallery" aria-label="Postales de una gira musical">
+          <figure class="music-shot">
+            <img
+              src="images/underground-stage.jpg"
+              alt="Luces y equipo sobre un escenario de club"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption><span>01</span> CLUBES UNDERGROUND</figcaption>
+          </figure>
+          <figure class="music-shot">
+            <img
+              src="images/festival-crowd.jpg"
+              alt="Multitud reunida frente a un escenario de festival"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption><span>02</span> EL RUIDO CRECE</figcaption>
+          </figure>
+          <figure class="music-shot">
+            <img
+              src="images/headliner-stage.jpg"
+              alt="Artista frente a un gran público durante un concierto"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption><span>03</span> NOCHE DE HEADLINER</figcaption>
+          </figure>
+        </div>
+        <p class="photo-credit">
+          Fotografías de
+          <a
+            href="https://unsplash.com/license"
+            target="_blank"
+            rel="noreferrer"
+            >Unsplash</a
+          >.
+        </p>
+
+        <p>
+          El recorrido siempre tiene la misma estructura — salida, cuatro actos
+          de cinco paradas y llegada —, pero las ciudades y su orden se sortean
+          al crear la partida. El esquema de abajo sirve para reconocer los
+          símbolos;
+          <strong
+            >no representa las ciudades ni el orden de casillas de tu ruta
+            real</strong
+          >. La app muestra la parada actual en el modal de aterrizaje, no un
+          mapa completo con todas las ciudades.
+        </p>
+
+        <figure class="tour-map">
+          <div class="tour-map-heading">
+            <span>WORLD TOUR / MAPA DE CARRERA</span>
+            <span>RUTA CONCEPTUAL · NO A ESCALA</span>
+          </div>
+          <svg
+            class="tour-map-art"
+            viewBox="0 0 960 390"
+            role="img"
+            aria-labelledby="tour-map-title tour-map-description"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <title id="tour-map-title">Mapa conceptual del World Tour</title>
+            <desc id="tour-map-description">
+              Una ruta ilustrada conecta la salida con cuatro actos musicales
+              hasta llegar al escenario principal. Cada partida genera ciudades
+              y un orden diferentes.
+            </desc>
+            <defs>
+              <linearGradient id="map-background" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#181a36" />
+                <stop offset="1" stop-color="#111326" />
+              </linearGradient>
+              <linearGradient id="map-route" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#a58cff" />
+                <stop offset=".45" stop-color="#f5bd4f" />
+                <stop offset=".72" stop-color="#ff5877" />
+                <stop offset="1" stop-color="#59d6ae" />
+              </linearGradient>
+              <pattern
+                id="map-grid"
+                width="48"
+                height="48"
+                patternUnits="userSpaceOnUse"
+              >
+                <path
+                  d="M48 0H0V48"
+                  fill="none"
+                  stroke="#bfc2e8"
+                  stroke-opacity=".07"
+                />
+              </pattern>
+            </defs>
+            <rect width="960" height="390" rx="24" fill="url(#map-background)" />
+            <rect width="960" height="390" rx="24" fill="url(#map-grid)" />
+            <g
+              fill="#292c4c"
+              stroke="#8589b0"
+              stroke-opacity=".2"
+              stroke-width="2"
+            >
+              <path d="m105 112 32-28 55-4 22 17 45 4 25 25-18 17-44 1-15 20-30 4-9 24-30-8-7-27-33-10-19-24z" />
+              <path d="m242 197 27 13 14 34-13 39-17 28-14-35-13-34 7-30z" />
+              <path d="m421 120 26-21 34 3 19-16 46 7 28-17 61 11 15 22 43-1 35 25-21 20-50-6-20 19-50-7-22 21-45-8-32 19-40-18-36 4-26-24z" />
+              <path d="m479 190 34-12 42 13 24 31-18 47-27 31-26-19-9-35-29-22z" />
+              <path d="m661 222 26-10 34 13 18 25-34 11-35-14z" />
+            </g>
+            <path
+              d="M115 235 C205 177 258 238 346 203 S486 221 571 169 723 190 853 128"
+              fill="none"
+              stroke="#f5bd4f"
+              stroke-opacity=".16"
+              stroke-width="16"
+              stroke-linecap="round"
+            />
+            <path
+              d="M115 235 C205 177 258 238 346 203 S486 221 571 169 723 190 853 128"
+              fill="none"
+              stroke="url(#map-route)"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-dasharray="8 10"
+            />
+            <g class="map-stop">
+              <circle cx="115" cy="235" r="13" fill="#a58cff" />
+              <circle cx="115" cy="235" r="5" fill="#fff" />
+              <text x="115" y="278">START</text>
+              <circle cx="346" cy="203" r="13" fill="#f5bd4f" />
+              <circle cx="346" cy="203" r="5" fill="#fff" />
+              <text x="346" y="247">UNDERGROUND</text>
+              <circle cx="571" cy="169" r="13" fill="#ff5877" />
+              <circle cx="571" cy="169" r="5" fill="#fff" />
+              <text x="571" y="213">THE BUZZ</text>
+              <circle cx="722" cy="179" r="13" fill="#a58cff" />
+              <circle cx="722" cy="179" r="5" fill="#fff" />
+              <text x="722" y="222">GOING GLOBAL</text>
+              <circle cx="853" cy="128" r="15" fill="#59d6ae" />
+              <circle cx="853" cy="128" r="6" fill="#fff" />
+              <text x="853" y="170">HEADLINER</text>
+            </g>
+            <text class="map-note" x="48" y="350">
+              1 SALIDA <tspan fill="#7f83a6">/</tspan> 20 CIUDADES
+              <tspan fill="#7f83a6">/</tspan> 1 LLEGADA
+            </text>
+            <text class="map-note map-note-right" x="912" y="350">
+              CIUDADES ALEATORIAS POR JUGADOR
+            </text>
+          </svg>
+          <ol class="tour-map-mobile" aria-label="Etapas del World Tour">
+            <li>
+              <span>00</span>
+              <div><strong>Salida</strong><small>Inicio de la gira</small></div>
+            </li>
+            <li>
+              <span>01</span>
+              <div>
+                <strong>Underground</strong><small>Ciudades 1–5</small>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div><strong>The Buzz</strong><small>Ciudades 6–10</small></div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <strong>Going Global</strong><small>Ciudades 11–15</small>
+              </div>
+            </li>
+            <li>
+              <span>04</span>
+              <div>
+                <strong>Headliner</strong><small>Ciudades 16–20</small>
+              </div>
+            </li>
+            <li>
+              <span>21</span>
+              <div><strong>Llegada</strong><small>Final de la ruta</small></div>
+            </li>
+          </ol>
+          <figcaption>
+            Mapa visual de la carrera. Las ciudades y el orden cambian en cada
+            partida; el tablero real muestra la parada actual.
+          </figcaption>
+        </figure>
+
+        <!-- TILE TYPES -->
+        <h3
+          style="
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+            margin-top: 36px;
+            color: var(--ink);
+          "
+        >
+          Tipos de casilla
+        </h3>
+
+        <p>
+          Cada ciudad del tablero tiene un tipo. El tipo determina
+          <strong>qué pasa cuando aterrizas ahí</strong>.
+        </p>
+
+        <div class="tile-types-grid">
+          <div class="tile-type-card">
+            <div class="tile-type-emoji" aria-hidden="true"></div>
+            <div class="tile-type-name">Concert</div>
+            <p class="tile-type-effect">
+              Parada normal de la gira. Se muestra el aterrizaje y se continúa a
+              la <strong>siguiente ronda</strong>.
+            </p>
+          </div>
+          <div class="tile-type-card">
+            <div class="tile-type-emoji" aria-hidden="true"></div>
+            <div class="tile-type-name">Festival</div>
+            <p class="tile-type-effect">
+              Casilla temática de la ruta. <strong>No dispara una mecánica
+              automática</strong> por sí sola; las Reaction Cards dependen del
+              modo: 💿 Vinilo (tablero físico/GM) o 📡 Streaming (backstage).
+            </p>
+          </div>
+          <div class="tile-type-card">
+            <div class="tile-type-emoji" aria-hidden="true"></div>
+            <div class="tile-type-name">Rival Band</div>
+            <p class="tile-type-effect">
+              La app abre el flujo de <strong>duelo</strong> para elegir al
+              oponente.
+            </p>
+          </div>
+          <div class="tile-type-card">
+            <div class="tile-type-emoji" aria-hidden="true"></div>
+            <div class="tile-type-name">Sold Out</div>
+            <p class="tile-type-effect">
+              Activa <strong>Double Platinum</strong> para la siguiente
+              resolución de ronda.
+            </p>
+          </div>
+          <div class="tile-type-card">
+            <div class="tile-type-emoji" aria-hidden="true"></div>
+            <div class="tile-type-name">Record Deal</div>
+            <p class="tile-type-effect">
+              La división de puntos con dados está
+              <strong>pendiente</strong>; actualmente se continúa a la ronda
+              siguiente sin tirar dados.
+            </p>
+          </div>
+        </div>
+
+        <!-- BOARD VISUAL -->
+        <div class="board-visual">
+          <div class="board-act-label">Salida — posición 0</div>
+          <div class="board-row">
+            <div class="sq s-start"><span class="sq-label">START</span></div>
+          </div>
+
+          <div class="board-act-label">Acto 1 — Underground</div>
+          <div class="board-row">
+            <div class="sq s-concert">
+              <span class="sq-num">1</span>
+            </div>
+            <div class="sq s-festival">
+              <span class="sq-num">2</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">3</span>
+            </div>
+            <div class="sq s-rival">
+              <span class="sq-num">4</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">5</span>
+            </div>
+          </div>
+
+          <div class="board-act-label">Acto 2 — The Buzz</div>
+          <div class="board-row">
+            <div class="sq s-concert">
+              <span class="sq-num">6</span>
+            </div>
+            <div class="sq s-soldout">
+              <span class="sq-num">7</span>
+            </div>
+            <div class="sq s-festival">
+              <span class="sq-num">8</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">9</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">10</span>
+            </div>
+          </div>
+
+          <div class="board-act-label">Acto 3 — Going Global</div>
+          <div class="board-row">
+            <div class="sq s-rival">
+              <span class="sq-num">11</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">12</span>
+            </div>
+            <div class="sq s-festival">
+              <span class="sq-num">13</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">14</span>
+            </div>
+            <div class="sq s-soldout">
+              <span class="sq-num">15</span>
+            </div>
+          </div>
+
+          <div class="board-act-label">Acto 4 — Headliner</div>
+          <div class="board-row">
+            <div class="sq s-concert">
+              <span class="sq-num">16</span>
+            </div>
+            <div class="sq s-festival">
+              <span class="sq-num">17</span>
+            </div>
+            <div class="sq s-rival">
+              <span class="sq-num">18</span>
+            </div>
+            <div class="sq s-concert">
+              <span class="sq-num">19</span>
+            </div>
+            <div class="sq s-soldout">
+              <span class="sq-num">20</span>
+            </div>
+          </div>
+
+          <div class="board-act-label">Llegada — posición 21</div>
+          <div class="board-row">
+            <div class="sq s-finish"><span class="sq-label">FINISH</span></div>
+          </div>
+
+          <div class="board-legend" style="margin-top: 16px">
+            <div class="bl-item">
+              <div
+                class="bl-dot"
+                style="background: #f2f0eb; border-color: #cbc8bf"
+              ></div>
+              Concert — normal
+            </div>
+            <div class="bl-item">
+              <div
+                class="bl-dot"
+                style="background: #fffbf0; border-color: #c9920a"
+              ></div>
+              Festival — temática
+            </div>
+            <div class="bl-item">
+              <div
+                class="bl-dot"
+                style="background: #fff5f5; border-color: #e8192c"
+              ></div>
+              Rival Band — Duel
+            </div>
+            <div class="bl-item">
+              <div
+                class="bl-dot"
+                style="background: #f0fff4; border-color: #15803d"
+              ></div>
+              Sold Out — Double Platinum
+            </div>
+            <div class="bl-item">
+              <div
+                class="bl-dot"
+                style="background: #eff6ff; border-color: #1d4ed8"
+              ></div>
+              Record Deal — pendiente
+            </div>
+          </div>
+        </div>
+
+        <div class="callout gold">
+          <div class="callout-title">Ejemplo ilustrativo</div>
+          <p>
+            El dibujo de arriba es solo una ilustración fija: no representa el
+            orden real de las rutas de una partida. La app selecciona
+            <strong>cinco ciudades al azar por acto para cada jugador</strong>;
+            los tipos de casilla y el contenido cambian con la ciudad.
+          </p>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Aterrizaje en una casilla especial</div>
+          <p>
+            Al avanzar, la app puede mostrar un modal con la ciudad, su historia
+            y el tipo de casilla. Rival Band abre el flujo de duelo y Sold Out
+            activa Double Platinum. Festival ya no dispara mecánica automática.
+            En 📡 <strong>Streaming</strong>, los backstages aparecen en posiciones
+            3, 6, 9, 12, 15 y 18; en 💿 <strong>Vinilo</strong>, el tablero físico
+            decide cuándo hay Reaction Card. Record Deal todavía no ejecuta la
+            división con dados.
+          </p>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">World Tour y puntuación son distintos</div>
+          <p>
+            Ganar una ronda suma puntos y mueve tu posición en la ruta; son dos
+            progresos relacionados con acciones de juego, pero no son la misma
+            cosa. La llegada del World Tour
+            <strong>no finaliza por sí sola la partida</strong>: el objetivo de
+            la sesión es alcanzar 22 puntos. Si nadie gana una ronda, nadie
+            avanza. Al llegar al final de la ruta, la posición queda en la
+            llegada.
+          </p>
+          <p>
+            Nota: si la app muestra el aviso de combo, la posición del ganador
+            puede avanzar sin que aparezca el modal de aterrizaje en esa ronda.
+          </p>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     4. CÓMO SE JUEGA UNA RONDA
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">04 / En cada ciudad</div>
+        <h2 class="chapter-title">Una ronda, un nuevo show</h2>
+
+        <p class="lead">
+          El Game Master configura la partida y dirige todas las rondas desde la
+          app. Todos pueden responder en cada ronda; el Game Master decide quién
+          acertó.
+        </p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title">Configura e inicia la partida</div>
+              <p class="step-text">
+                Añade entre <strong>2 y 8 jugadores</strong>. Si quieres,
+                selecciona géneros y décadas; si no seleccionas filtros, se usan
+                todos. Pulsa iniciar y espera a que la app conecte con el
+                servidor para crear la sesión.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title">Abre una ronda y apuesta si quieres</div>
+              <p class="step-text">
+                La app obtiene la siguiente canción y pregunta. Desde la
+                <strong>ronda 2</strong>, cada jugador puede apostar como máximo
+                un token antes de escuchar. El temporizador de apuesta es de 10
+                segundos; el servidor registra y consume el token.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title">Escuchen el audio y respondan</div>
+              <p class="step-text">
+                El Game Master reproduce la vista previa desde el dispositivo.
+                Los jugadores responden en voz alta. Todos pueden participar; el
+                Game Master arbitra quién acertó y elige al ganador en la app.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title">El Game Master revela el resultado</div>
+              <p class="step-text">
+                Al revelar el resultado, el servidor calcula los puntos de la
+                respuesta, la apuesta y los modificadores activos. La app
+                actualiza la puntuación.
+                <strong
+                  >Si nadie acierta, selecciona que no hubo ganador: nadie
+                  avanza en World Tour.</strong
+                >
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">5</div>
+            <div class="step-content">
+              <div class="step-title">El ganador avanza en el tablero</div>
+              <p class="step-text">
+                En una ronda normal, solo el ganador avanza
+                <strong>una posición</strong> en su ruta. La app muestra el
+                aterrizaje. Rival Band abre el duelo; Sold Out activa Double
+                Platinum para la siguiente resolución de ronda.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">6</div>
+            <div class="step-content">
+              <div class="step-title">
+                Se aplica el efecto de la casilla si corresponde
+              </div>
+              <p class="step-text">
+                Continúa desde el modal de aterrizaje. En 📡 Streaming, si el
+                ganador cayó en backstage, la app muestra la carta revelada para
+                usarla o descartarla. En 💿 Vinilo, el GM registra la carta
+                física cuando corresponda. Record Deal aún no tira dados ni
+                divide puntos. Si aparece un combo, sigue el aviso para escanear
+                una Power Card o saltar el escaneo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flow">
+          <div class="flow-label">// Resumen visual del flujo</div>
+          <div class="flow-steps">
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>Configurar jugadores, modo y filtros</strong>
+                — elige 💿 Vinilo o 📡 Streaming antes de empezar</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>Obtener ronda y apostar</strong> (apuestas desde ronda
+                2)</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>Reproducir audio</strong> — todos pueden
+                responder</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>Game Master revela</strong> y el servidor calcula los
+                puntos</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>El ganador avanza una posición</strong> en su ruta
+                local</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text"
+                ><strong>Rival Band</strong> → duelo ·
+                <strong>Sold Out</strong> → Double Platinum ·
+                <strong>Backstage (Streaming)</strong> → carta revelada, usar o descartar</span
+              >
+            </div>
+            <div class="flow-item">
+              <span class="flow-arrow">→</span
+              ><span class="flow-text">Siguiente ronda</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     5. LOS FANS — CÓMO SE CALCULAN
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">05 / Tu público</div>
+        <h2 class="chapter-title">Puntos y fans</h2>
+
+        <p>
+          Los puntos (llamados también fans en el tema del juego) se calculan al
+          revelar cada ronda. El servidor aplica el valor de la pregunta, las
+          apuestas y los modificadores activos. La app muestra la puntuación
+          actual.
+        </p>
+
+        <div class="formula-block">
+          <div class="formula-label">
+            // Cómo se calculan los fans de una ronda
+          </div>
+          <div class="formula-eq">
+            Base <span class="plus">+</span> apuesta
+            <span class="times"> +/−</span> modificadores activos
+            <span class="result"> = Puntos</span>
+          </div>
+          <div class="formula-example">
+            La cantidad final depende de la pregunta y de los efectos que
+            realmente estén activos en esa ronda. Los modificadores de Reaction
+            Cards y Power Cards no son todos equivalentes; sigue el resultado
+            que muestra la app.
+          </div>
+        </div>
+
+        <h3
+          style="
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+            margin-top: 32px;
+          "
+        >
+          Valor de cada pregunta
+        </h3>
+
+        <table class="rules-table">
+          <thead>
+            <tr>
+              <th>Tipo de pregunta</th>
+              <th>Fans base</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fácil — canción o artista</td>
+              <td
+                style="
+                  color: var(--green);
+                  font-family: 'DM Mono', monospace;
+                  font-weight: 700;
+                "
+              >
+                +1 fan
+              </td>
+            </tr>
+            <tr>
+              <td>Medio — década o letra</td>
+              <td
+                style="
+                  color: var(--gold);
+                  font-family: 'DM Mono', monospace;
+                  font-weight: 700;
+                "
+              >
+                +2 fans
+              </td>
+            </tr>
+            <tr>
+              <td>Difícil — challenge</td>
+              <td
+                style="
+                  color: var(--accent);
+                  font-family: 'DM Mono', monospace;
+                  font-weight: 700;
+                "
+              >
+                +2 fans
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     6. TOKENS DE APUESTA
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">06 / Riesgo de gira</div>
+        <h2 class="chapter-title">Apuestas antes del show</h2>
+
+        <p>
+          Antes del audio y desde la ronda 2, cada jugador puede apostar como
+          máximo un token. El temporizador de apuesta dura
+          <strong>10 segundos</strong>. El backend valida y consume el token
+          registrado; consulta en pantalla el valor y el riesgo de cada opción.
+        </p>
+
+        <div class="tokens">
+          <div class="token-row">
+            <div
+              class="token-badge"
+              style="
+                color: var(--green);
+                border-color: var(--green);
+                background: #f0fff4;
+              "
+            >
+              <span style="color: var(--green)">+1</span>
+            </div>
+            <div class="token-info">
+              <div class="token-name">Fan Token</div>
+              <p class="token-desc">
+                Consulta en la app el valor y las condiciones de este token
+                antes de confirmarlo.
+              </p>
+            </div>
+          </div>
+          <div class="token-row">
+            <div
+              class="token-badge"
+              style="
+                color: var(--blue);
+                border-color: var(--blue);
+                background: #eff6ff;
+              "
+            >
+              <span style="color: var(--blue)">+2</span>
+            </div>
+            <div class="token-info">
+              <div class="token-name">Doble Token</div>
+              <p class="token-desc">
+                Consulta en la app el valor y las condiciones de este token
+                antes de confirmarlo.
+              </p>
+            </div>
+          </div>
+          <div class="token-row">
+            <div
+              class="token-badge"
+              style="
+                color: var(--accent);
+                border-color: var(--accent);
+                background: #fff5f5;
+              "
+            >
+              <span style="color: var(--accent)">−3</span>
+            </div>
+            <div class="token-info">
+              <div class="token-name">Risk Token</div>
+              <p class="token-desc">
+                Es una apuesta de riesgo. La app muestra las condiciones
+                aplicables antes de confirmar la apuesta.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout red">
+          <div class="callout-title">Reglas de los tokens</div>
+          <p>
+            <strong>Solo disponibles desde la ronda 2.</strong> Se apuestan
+            antes de escuchar, nunca después; máximo 1 token por jugador y
+            ronda. Una vez registrada, el backend consume la apuesta. El
+            resultado de puntos depende de la respuesta y del tipo de token.
+          </p>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     7. REACTION CARDS
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">07 / Lo que pasa en la carretera</div>
+        <h2 class="chapter-title">Reaction Cards</h2>
+
+        <p class="lead">
+          Las Reaction Cards cambian el estado de la partida. <strong>No hay
+          inventario</strong>: la carta se usa en el acto o se descarta. Las
+          cartas con duración (MUTE, ALLIANCE, ARTIST HOLD…) se retiran al
+          terminar su efecto.
+        </p>
+
+        <div class="tile-types-grid" style="margin-bottom: 24px">
+          <div class="tile-type-card">
+            <div class="tile-type-name">💿 Vinilo (antes: tablero físico + GM)</div>
+            <p class="tile-type-effect">
+              El tablero físico indica cuándo tomar carta. El jugador la saca del
+              mazo físico y el GM la registra en la app apuntando al jugador
+              específico. La app aplica el efecto en el acto.
+            </p>
+          </div>
+          <div class="tile-type-card">
+            <div class="tile-type-name">📡 Streaming (nuevo)</div>
+            <p class="tile-type-effect">
+              La ruta decide: cada <strong>backstage</strong> en posiciones
+              3, 6, 9, 12, 15 y 18 revela una carta virtual del mazo backend.
+              El dueño es el ganador que cayó ahí. El GM la usa o la descarta;
+              pasar de ronda también la descarta.
+            </p>
+          </div>
+        </div>
+
+        <p>La app ofrece efectos inmediatos y efectos que modifican rondas:</p>
+
+        <!-- TIPO A -->
+        <div class="cards-section">
+          <div class="card-type-header">
+            <div class="card-type-dot" style="background: var(--green)"></div>
+            <span class="card-type-label">Tipo A — Efecto inmediato</span>
+            <span class="card-type-desc"
+              >Se aplican al seleccionar la carta</span
+            >
+          </div>
+
+          <div class="cards-list">
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">ROYALTIES</div>
+                <p class="card-effect">
+                  Transfiere <strong>1 punto</strong> del líder a quien usa la
+                  carta. Si quien la usa ya es líder, no se aplica.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">COPYRIGHTS</div>
+                <p class="card-effect">
+                  El jugador objetivo pierde
+                  <strong
+                    >la mitad de los puntos ganados en la última ronda</strong
+                  >
+                  (redondeado hacia abajo). No transfiere esos puntos a quien la
+                  usa.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">SOLD OUT</div>
+                <p class="card-effect">
+                  <strong>+1 punto</strong> para el jugador seleccionado. Es
+                  distinta de la casilla Sold Out del World Tour.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">BAD REVIEW</div>
+                <p class="card-effect">
+                  Elige a un jugador rival. Ese jugador
+                  <strong>pierde 1 fan</strong> ahora mismo. Mínimo 0.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">MANAGEMENT FEE</div>
+                <p class="card-effect">
+                  El jugador objetivo pierde <strong>1 punto</strong>. Este
+                  efecto no reduce su puntuación por debajo de cero.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">CHARITY SHOW</div>
+                <p class="card-effect">
+                  El jugador con más puntos cede <strong>1 punto</strong> a
+                  alguien con la puntuación mínima; si hay varios, se elige uno
+                  al azar.
+                </p>
+              </div>
+              <span class="card-tag tag-instant">Inmediato</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">ALLIANCE</div>
+                <p class="card-effect">
+                  Elige a otro jugador. Durante <strong>3 rondas</strong>, si
+                  uno gana, el total se reparte entre ambos
+                  <strong>50/50</strong> (la mitad se redondea hacia abajo). La
+                  app gestiona la alianza activa.
+                </p>
+              </div>
+              <span class="card-tag tag-duration">3 rondas</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">FEATURING</div>
+                <p class="card-effect">
+                  Elige a otro jugador. Cuando se aplica el efecto, ambos
+                  reciben el <strong>total de puntos</strong> de esa ronda; no
+                  se divide entre ellos.
+                </p>
+              </div>
+              <span class="card-tag tag-duration">1 uso</span>
+            </div>
+          </div>
+
+          <!-- TIPO B -->
+          <div class="card-type-header" style="margin-top: 16px">
+            <div class="card-type-dot" style="background: var(--orange)"></div>
+            <span class="card-type-label"
+              >Tipo B — Afecta la próxima ronda</span
+            >
+            <span class="card-type-desc"
+              >Bloqueos o condiciones para una o más rondas</span
+            >
+          </div>
+
+          <div class="cards-list">
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">MUTE</div>
+                <p class="card-effect">
+                  Elige a un jugador rival. Ese jugador no puede responder
+                  durante <strong>1 ronda</strong>.
+                </p>
+              </div>
+              <span class="card-tag tag-next">1 ronda</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">STOP-BLAST</div>
+                <p class="card-effect">
+                  Bloquea a los demás jugadores durante
+                  <strong>1 ronda</strong>; el jugador seleccionado es el único
+                  que puede responder.
+                </p>
+              </div>
+              <span class="card-tag tag-next">1 ronda</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">DUEL</div>
+                <p class="card-effect">
+                  Abre un duelo <strong>1 contra 1</strong> para la siguiente
+                  ronda.
+                </p>
+              </div>
+              <span class="card-tag tag-next">1 ronda</span>
+            </div>
+            <div class="card-row">
+              <div class="card-emoji-col" aria-hidden="true"></div>
+              <div class="card-info">
+                <div class="card-name">ARTIST HOLD</div>
+                <p class="card-effect">
+                  El jugador con <strong>más puntos</strong> queda congelado
+                  durante <strong>2 rondas</strong>.
+                </p>
+              </div>
+              <span class="card-tag tag-next">2 rondas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">¿Quién es el "líder"?</div>
+          <p>
+            Cuando una carta menciona al líder (por ejemplo, ROYALTIES, ARTIST
+            HOLD o CHARITY SHOW), se refiere a quien tiene
+            <strong>más puntos</strong>, no a quien está más adelante en la
+            ruta. La app gestiona la selección del objetivo.
+          </p>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     8. POWERCARDS
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">08 / Momentos de estrella</div>
+        <h2 class="chapter-title">Power Cards y combos</h2>
+
+        <p class="lead">
+          Las Power Cards son cartas físicas con QR que se validan contra la
+          sesión activa. El inventario pertenece a esa partida: no lo trates
+          como guardado permanente entre sesiones.
+        </p>
+
+        <div class="callout purple">
+          <div class="callout-title">
+            Hot Streak — Cómo conseguir una Power Card
+          </div>
+          <p>
+            Cuando el servidor detecta
+            <strong>3 aciertos consecutivos del mismo ganador</strong>, la app
+            muestra un aviso. El Game Master puede cerrarlo para abrir el lector
+            QR o saltar el escaneo. Sigue las indicaciones en pantalla para
+            asignar la carta al jugador y a esta sesión. Los códigos empiezan
+            por <strong>HITBACK_PC_</strong>.
+          </p>
+        </div>
+
+        <div class="cards-list" style="margin-top: 24px">
+          <div class="card-row">
+            <div class="card-emoji-col" aria-hidden="true"></div>
+            <div class="card-info">
+              <div class="card-name">Efectos de Power Card</div>
+              <p class="card-effect">
+                El catálogo puede incluir efectos inmediatos (por ejemplo, LABEL
+                FEE) y cartas que se guardan en el inventario. Consulta la
+                descripción y las opciones que presenta la app antes de activar
+                una carta.
+              </p>
+            </div>
+            <span class="card-tag tag-duration">QR validado</span>
+          </div>
+        </div>
+
+        <p style="margin-top: 16px; font-size: 13px; color: var(--subtle)">
+          Si aparece un combo, el flujo de la app puede avanzar la posición del
+          jugador sin mostrar el aterrizaje World Tour. Las rutas tampoco se
+          guardan al cerrar o reiniciar la app.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     9. MECÁNICAS ESPECIALES
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">09 / Entre bambalinas</div>
+        <h2 class="chapter-title">Alianzas y regresos</h2>
+
+        <h3
+          style="
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            color: var(--ink);
+          "
+        >
+          B-SIDE Comeback
+        </h3>
+        <p>
+          Si un jugador lleva <strong>4 rondas seguidas sin ganar fans</strong>,
+          entra en modo B-SIDE. La app lo marca con un badge especial. En su
+          próxima respuesta correcta recibe
+          <strong>+1 fan bonus</strong> automáticamente. Sucede una sola vez —
+          el bonus desaparece al ganarlo.
+        </p>
+
+        <h3
+          style="
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            margin-top: 32px;
+            color: var(--ink);
+          "
+        >
+          ALLIANCE — cómo funciona el reparto
+        </h3>
+        <p>
+          Cuando uno de los dos aliados gana, el total se distribuye
+          <strong>50/50 entre ambos</strong> durante 3 rondas. La app aplica el
+          reparto; no significa que cada aliado reciba el total completo.
+        </p>
+
+        <h3
+          style="
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            margin-top: 32px;
+            color: var(--ink);
+          "
+        >
+          FEATURING — la diferencia con ALLIANCE
+        </h3>
+        <p>
+          Con FEATURING, el jugador elegido y el ganador reciben cada uno el
+          <strong>total de puntos</strong> de esa ronda. No se divide como en
+          ALLIANCE.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     10. CÓMO SE GANA
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">10 / La meta de la temporada</div>
+        <h2 class="chapter-title">¿Qué significa ganar?</h2>
+
+        <div class="win-section">
+          <span class="win-icon" aria-hidden="true"></span>
+          <div class="win-title">WORLD TOUR</div>
+          <ul class="win-rules-list">
+            <li>
+              <span aria-hidden="true"></span
+              ><span
+                >La partida tiene como objetivo actual alcanzar
+                <strong>22 puntos</strong>.</span
+              >
+            </li>
+            <li>
+              <span aria-hidden="true"></span
+              ><span
+                >La puntuación de la sesión la calcula el servidor. El World
+                Tour es una ruta local separada y no se usa como desempate ni
+                como bonus de llegada.</span
+              >
+            </li>
+            <li>
+              <span aria-hidden="true"></span
+              ><span
+                >Al llegar al objetivo de puntos, la app cierra la partida y
+                señala el resultado. Llegar a la posición final del World Tour
+                por sí solo no termina la sesión.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- ═══════════════════════════════════════
+     11. REFERENCIA RÁPIDA
+════════════════════════════════════════ -->
+      <section class="chapter">
+        <div class="chapter-num">11 / Guía de backstage</div>
+        <h2 class="chapter-title">Resuelve cualquier parada</h2>
+
+        <table class="rules-table">
+          <thead>
+            <tr>
+              <th>Si pasa esto...</th>
+              <th>Entonces...</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Nadie acierta la canción</td>
+              <td>
+                No hay ganador ni avance en World Tour. Se prepara la siguiente
+                ronda.
+              </td>
+            </tr>
+            <tr>
+              <td>STOP-BLAST activo y el holder no responde</td>
+              <td>
+                Ronda descartada. Nadie avanza. El STOP-BLAST se consume igual.
+              </td>
+            </tr>
+            <tr>
+              <td>DUEL activo y ninguno de los dos responde</td>
+              <td>
+                Ronda descartada. Los demás jugadores seguían bloqueados esa
+                ronda.
+              </td>
+            </tr>
+            <tr>
+              <td>Caigo en un backstage (📡 Streaming)</td>
+              <td>
+                La app revela una Reaction Card para el ganador que cayó ahí.
+                Se usa en el acto o se descarta. Si no se usa, se pierde al
+                pasar de ronda.
+              </td>
+            </tr>
+            <tr>
+              <td>Estoy jugando en 💿 Vinilo</td>
+              <td>
+                El tablero físico indica cuándo hay carta. El jugador la saca
+                del mazo físico y el GM la registra en la app sobre el jugador
+                específico.
+              </td>
+            </tr>
+            <tr>
+              <td>Caigo en una casilla Rival Band</td>
+              <td>La app abre el flujo de duelo para elegir oponente.</td>
+            </tr>
+            <tr>
+              <td>Caigo en una casilla Sold Out</td>
+              <td>
+                Se activa Double Platinum para la siguiente resolución de ronda.
+              </td>
+            </tr>
+            <tr>
+              <td>Una carta me quita más fans de los que tengo</td>
+              <td>Mis fans quedan en 0. No hay fans negativos.</td>
+            </tr>
+            <tr>
+              <td>Quiero apostar o revisar el riesgo de un token</td>
+              <td>
+                Consulta el valor y las condiciones que muestra la app antes de
+                confirmar; una apuesta registrada se consume.
+              </td>
+            </tr>
+            <tr>
+              <td>Dos jugadores responden al mismo tiempo</td>
+              <td>
+                El Tour Manager decide quién fue primero. Su decisión es final.
+              </td>
+            </tr>
+            <tr>
+              <td>Llego al final de mi ruta World Tour</td>
+              <td>
+                La posición final no termina por sí sola la partida; el objetivo
+                actual es llegar a 22 puntos.
+              </td>
+            </tr>
+            <tr>
+              <td>Caigo en Record Deal</td>
+              <td>
+                La división con dados está pendiente; actualmente continúa la
+                partida sin tirar dados.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <!-- ── BACK COVER ── -->
+    <section class="back-cover">
+      <div class="back-title">HIT<span>BACK</span></div>
+      <div
+        style="
+          font-family: 'DM Mono', monospace;
+          font-size: 10px;
+          letter-spacing: 3px;
+          color: rgba(255, 255, 255, 0.3);
+          text-transform: uppercase;
+        "
+      >
+        HITBACK · Manual de usuario actualizado · 22/10/2026
+      </div>
+    </section>
+  </body>
+</html>
