@@ -20,7 +20,7 @@
       <div class="cover-top">
         <div class="cover-tag">Guía de la gira · Manual de usuario</div>
         <div class="cover-players">
-          2 – 8 Jugadores<br />+ app y conexión al servidor
+          2 – 8 Jugadores<br />+ app HITBACK
         </div>
       </div>
 
@@ -104,9 +104,9 @@
 
         <p>
           Tu posición muestra cuánto has avanzado en la gira; los puntos miden
-          cómo te va en el juego. Son dos progresos distintos. La sesión tiene
-          como objetivo actual llegar a <strong>22 puntos</strong>: alcanzar la
-          última ciudad no termina por sí solo la partida.
+          cómo te va en el juego. Son dos progresos distintos. El objetivo de la
+          partida es llegar a <strong>22 puntos</strong>: alcanzar la última
+          ciudad no termina por sí solo la partida.
         </p>
 
         <div class="callout gold">
@@ -130,6 +130,24 @@
         <div class="chapter-num">02 / Antes del primer show</div>
         <h2 class="chapter-title">Prepara a tu banda</h2>
 
+        <div class="callout red">
+          <div class="callout-title">
+            Elige el modo antes de empezar (obligatorio)
+          </div>
+          <p>
+            <strong>💿 Vinilo</strong>: juegas con tablero y mazo físico. El
+            tablero físico indica cuándo hay Reaction Card; el jugador la saca
+            del mazo físico y el
+            <strong>GM la registra en la app</strong> apuntando al jugador
+            específico. Las cartas salen del mazo físico.<br /><br />
+            <strong>📡 Streaming</strong>: la app lleva la gira digital. Cada
+            <strong>backstage</strong> en las posiciones 3, 6, 9, 12, 15 y 18
+            revela una Reaction Card virtual para el ganador que cayó ahí. El GM
+            la <strong>usa o descarta</strong> en el acto. No hay inventario. Las
+            cartas salen del backstage, no se eligen a mano.
+          </p>
+        </div>
+
         <div class="tokens" style="gap: 8px">
           <div
             class="token-row"
@@ -139,9 +157,9 @@
             <div class="token-info">
               <div class="token-name">World Tour en la app</div>
               <p class="token-desc">
-                Cada jugador tiene una ruta de 22 posiciones: salida, 20 ciudades
-                y llegada. La app muestra cada aterrizaje; la ruta se envía al
-                backend al crear la sesión y se persiste en el snapshot.
+                Cada jugador tiene una ruta de 22 posiciones: salida, 20
+                ciudades y llegada. La app muestra cada aterrizaje y tu avance
+                por la gira.
               </p>
             </div>
           </div>
@@ -153,10 +171,10 @@
             <div class="token-info">
               <div class="token-name">Reaction Cards</div>
               <p class="token-desc">
-                💿 <strong>Vinilo</strong>: el GM registra la carta que el jugador
-                saca del mazo físico. 📡 <strong>Streaming</strong>: cada backstage
-                (cada 3 casillas) revela una carta virtual que se usa o se descarta
-                en el acto. No hay inventario.
+                💿 <strong>Vinilo</strong>: el GM registra la carta que el
+                jugador saca del mazo físico. 📡 <strong>Streaming</strong>:
+                cada backstage (cada 3 casillas) revela una carta virtual que se
+                usa o se descarta en el acto. No hay inventario.
               </p>
             </div>
           </div>
@@ -166,10 +184,11 @@
           >
             <span class="route-mark" aria-hidden="true">03</span>
             <div class="token-info">
-              <div class="token-name">Power Cards QR</div>
+              <div class="token-name">Power Cards</div>
               <p class="token-desc">
-                Se pueden escanear desde el flujo de combo. El servidor valida
-                la carta y la asocia al inventario de la sesión.
+                En 💿 Vinilo se escanean desde el flujo de combo; en 📡
+                Streaming se reciben sin escáner. La carta queda asociada a tu
+                partida.
               </p>
             </div>
           </div>
@@ -182,7 +201,7 @@
               <div class="token-name">Tokens de apuesta</div>
               <p class="token-desc">
                 Se apuestan antes del audio a partir de la ronda 2. La app
-                muestra los disponibles y el servidor registra su consumo.
+                muestra los disponibles y registra su consumo.
               </p>
             </div>
           </div>
@@ -196,7 +215,7 @@
               <p class="token-desc">
                 La controla el Game Master para configurar e iniciar la partida,
                 reproducir rondas, registrar respuestas y gestionar los efectos
-                disponibles. Necesita conexión con el servidor.
+                disponibles. Necesita conexión a internet.
               </p>
             </div>
           </div>
@@ -220,10 +239,9 @@
         </p>
 
         <p>
-          Al iniciar la partida, la app genera una ruta aleatoria independiente
-          para cada jugador, escogiendo cinco ciudades para cada acto. Las rutas
-          no se sincronizan con el servidor ni se recuperan al reiniciar la
-          aplicación; dos jugadores pueden visitar la misma ciudad.
+          Al iniciar la partida, la app prepara una ruta aleatoria para cada
+          jugador, con cinco ciudades por acto. Dos jugadores pueden visitar la
+          misma ciudad.
         </p>
 
         <div class="callout gold">
@@ -238,9 +256,8 @@
           <p>
             Cada parada corresponde a una ciudad real y a un venue. Al
             aterrizar, la app puede mostrar su nombre, ubicación, historia, dato
-            musical y tipo de casilla. El Game Master lee el evento, resuelve la
-            mecánica indicada si está implementada y pulsa continuar para volver
-            al juego.
+            musical y tipo de casilla. El Game Master lee el evento, sigue la
+            indicación en pantalla y pulsa continuar para volver al juego.
           </p>
         </div>
 
@@ -393,7 +410,12 @@
                 />
               </pattern>
             </defs>
-            <rect width="960" height="390" rx="24" fill="url(#map-background)" />
+            <rect
+              width="960"
+              height="390"
+              rx="24"
+              fill="url(#map-background)"
+            />
             <rect width="960" height="390" rx="24" fill="url(#map-grid)" />
             <g
               fill="#292c4c"
@@ -401,10 +423,16 @@
               stroke-opacity=".2"
               stroke-width="2"
             >
-              <path d="m105 112 32-28 55-4 22 17 45 4 25 25-18 17-44 1-15 20-30 4-9 24-30-8-7-27-33-10-19-24z" />
+              <path
+                d="m105 112 32-28 55-4 22 17 45 4 25 25-18 17-44 1-15 20-30 4-9 24-30-8-7-27-33-10-19-24z"
+              />
               <path d="m242 197 27 13 14 34-13 39-17 28-14-35-13-34 7-30z" />
-              <path d="m421 120 26-21 34 3 19-16 46 7 28-17 61 11 15 22 43-1 35 25-21 20-50-6-20 19-50-7-22 21-45-8-32 19-40-18-36 4-26-24z" />
-              <path d="m479 190 34-12 42 13 24 31-18 47-27 31-26-19-9-35-29-22z" />
+              <path
+                d="m421 120 26-21 34 3 19-16 46 7 28-17 61 11 15 22 43-1 35 25-21 20-50-6-20 19-50-7-22 21-45-8-32 19-40-18-36 4-26-24z"
+              />
+              <path
+                d="m479 190 34-12 42 13 24 31-18 47-27 31-26-19-9-35-29-22z"
+              />
               <path d="m661 222 26-10 34 13 18 25-34 11-35-14z" />
             </g>
             <path
@@ -441,8 +469,11 @@
               <text x="853" y="170">HEADLINER</text>
             </g>
             <text class="map-note" x="48" y="350">
-              1 SALIDA <tspan fill="#7f83a6">/</tspan> 20 CIUDADES
-              <tspan fill="#7f83a6">/</tspan> 1 LLEGADA
+              1 SALIDA
+              <tspan fill="#7f83a6">/</tspan>
+              20 CIUDADES
+              <tspan fill="#7f83a6">/</tspan>
+              1 LLEGADA
             </text>
             <text class="map-note map-note-right" x="912" y="350">
               CIUDADES ALEATORIAS POR JUGADOR
@@ -455,9 +486,7 @@
             </li>
             <li>
               <span>01</span>
-              <div>
-                <strong>Underground</strong><small>Ciudades 1–5</small>
-              </div>
+              <div><strong>Underground</strong><small>Ciudades 1–5</small></div>
             </li>
             <li>
               <span>02</span>
@@ -471,9 +500,7 @@
             </li>
             <li>
               <span>04</span>
-              <div>
-                <strong>Headliner</strong><small>Ciudades 16–20</small>
-              </div>
+              <div><strong>Headliner</strong><small>Ciudades 16–20</small></div>
             </li>
             <li>
               <span>21</span>
@@ -518,17 +545,18 @@
             <div class="tile-type-emoji" aria-hidden="true"></div>
             <div class="tile-type-name">Festival</div>
             <p class="tile-type-effect">
-              Casilla temática de la ruta. <strong>No dispara una mecánica
-              automática</strong> por sí sola; las Reaction Cards dependen del
-              modo: 💿 Vinilo (tablero físico/GM) o 📡 Streaming (backstage).
+              Casilla temática de la ruta.
+              <strong>No dispara una mecánica automática</strong> por sí sola;
+              las Reaction Cards dependen del modo: 💿 Vinilo (tablero
+              físico/GM) o 📡 Streaming (backstage).
             </p>
           </div>
           <div class="tile-type-card">
             <div class="tile-type-emoji" aria-hidden="true"></div>
             <div class="tile-type-name">Rival Band</div>
             <p class="tile-type-effect">
-              La app abre el flujo de <strong>duelo</strong> para elegir al
-              oponente.
+              Con al menos 3 jugadores abre el flujo de <strong>duelo</strong>
+              para elegir oponente; con solo 2, avisa y sigue de ronda.
             </p>
           </div>
           <div class="tile-type-card">
@@ -543,9 +571,8 @@
             <div class="tile-type-emoji" aria-hidden="true"></div>
             <div class="tile-type-name">Record Deal</div>
             <p class="tile-type-effect">
-              La división de puntos con dados está
-              <strong>pendiente</strong>; actualmente se continúa a la ronda
-              siguiente sin tirar dados.
+              Al caer aquí, la partida continúa con la siguiente ronda; no se
+              tiran dados.
             </p>
           </div>
         </div>
@@ -672,7 +699,7 @@
                 class="bl-dot"
                 style="background: #eff6ff; border-color: #1d4ed8"
               ></div>
-              Record Deal — pendiente
+              Record Deal — acuerdo
             </div>
           </div>
         </div>
@@ -692,11 +719,11 @@
           <p>
             Al avanzar, la app puede mostrar un modal con la ciudad, su historia
             y el tipo de casilla. Rival Band abre el flujo de duelo y Sold Out
-            activa Double Platinum. Festival ya no dispara mecánica automática.
-            En 📡 <strong>Streaming</strong>, los backstages aparecen en posiciones
-            3, 6, 9, 12, 15 y 18; en 💿 <strong>Vinilo</strong>, el tablero físico
-            decide cuándo hay Reaction Card. Record Deal todavía no ejecuta la
-            división con dados.
+            activa Double Platinum. Festival no dispara mecánica automática.
+            En 📡 <strong>Streaming</strong>, los backstages aparecen en
+            posiciones 3, 6, 9, 12, 15 y 18; en 💿 <strong>Vinilo</strong>, el
+            tablero físico decide cuándo hay Reaction Card. Record Deal sigue a
+            la siguiente ronda sin tirar dados.
           </p>
         </div>
 
@@ -737,12 +764,14 @@
           <div class="step">
             <div class="step-n">1</div>
             <div class="step-content">
-              <div class="step-title">Configura e inicia la partida</div>
+              <div class="step-title">Configura modo, jugadores y filtros</div>
               <p class="step-text">
-                Añade entre <strong>2 y 8 jugadores</strong>. Si quieres,
-                selecciona géneros y décadas; si no seleccionas filtros, se usan
-                todos. Pulsa iniciar y espera a que la app conecte con el
-                servidor para crear la sesión.
+                Elige el modo: <strong>💿 Vinilo</strong> (tablero/mazo físico,
+                el GM registra cartas) o
+                <strong>📡 Streaming</strong> (backstages automáticos en
+                posiciones 3,6,9,12,15,18). Añade entre
+                <strong>2 y 8 jugadores</strong>, selecciona géneros/décadas si
+                quieres y pulsa iniciar.
               </p>
             </div>
           </div>
@@ -754,7 +783,7 @@
                 La app obtiene la siguiente canción y pregunta. Desde la
                 <strong>ronda 2</strong>, cada jugador puede apostar como máximo
                 un token antes de escuchar. El temporizador de apuesta es de 10
-                segundos; el servidor registra y consume el token.
+                segundos; la app registra y consume el token.
               </p>
             </div>
           </div>
@@ -774,7 +803,7 @@
             <div class="step-content">
               <div class="step-title">El Game Master revela el resultado</div>
               <p class="step-text">
-                Al revelar el resultado, el servidor calcula los puntos de la
+                Al revelar el resultado, se calculan los puntos de la
                 respuesta, la apuesta y los modificadores activos. La app
                 actualiza la puntuación.
                 <strong
@@ -806,9 +835,10 @@
                 Continúa desde el modal de aterrizaje. En 📡 Streaming, si el
                 ganador cayó en backstage, la app muestra la carta revelada para
                 usarla o descartarla. En 💿 Vinilo, el GM registra la carta
-                física cuando corresponda. Record Deal aún no tira dados ni
-                divide puntos. Si aparece un combo, sigue el aviso para escanear
-                una Power Card o saltar el escaneo.
+                física cuando corresponda. Record Deal sigue a la siguiente
+                ronda sin tirar dados. Si aparece un combo, sigue el aviso para
+                escanear una Power Card en 💿 Vinilo o ver la carta en 📡
+                Streaming.
               </p>
             </div>
           </div>
@@ -820,8 +850,8 @@
             <div class="flow-item">
               <span class="flow-arrow">→</span
               ><span class="flow-text"
-                ><strong>Configurar jugadores, modo y filtros</strong>
-                — elige 💿 Vinilo o 📡 Streaming antes de empezar</span
+                ><strong>Configurar jugadores, modo y filtros</strong> — elige
+                💿 Vinilo o 📡 Streaming antes de empezar</span
               >
             </div>
             <div class="flow-item">
@@ -841,15 +871,14 @@
             <div class="flow-item">
               <span class="flow-arrow">→</span
               ><span class="flow-text"
-                ><strong>Game Master revela</strong> y el servidor calcula los
+                ><strong>Game Master revela</strong> y se calculan los
                 puntos</span
               >
             </div>
             <div class="flow-item">
               <span class="flow-arrow">→</span
               ><span class="flow-text"
-                ><strong>El ganador avanza una posición</strong> en su ruta
-                local</span
+                ><strong>El ganador avanza una posición</strong> en su ruta</span
               >
             </div>
             <div class="flow-item">
@@ -857,7 +886,8 @@
               ><span class="flow-text"
                 ><strong>Rival Band</strong> → duelo ·
                 <strong>Sold Out</strong> → Double Platinum ·
-                <strong>Backstage (Streaming)</strong> → carta revelada, usar o descartar</span
+                <strong>Backstage (Streaming)</strong> → carta revelada, usar o
+                descartar</span
               >
             </div>
             <div class="flow-item">
@@ -879,9 +909,8 @@
 
         <p>
           Los puntos (llamados también fans en el tema del juego) se calculan al
-          revelar cada ronda. El servidor aplica el valor de la pregunta, las
-          apuestas y los modificadores activos. La app muestra la puntuación
-          actual.
+          revelar cada ronda. Se aplican el valor de la pregunta, las apuestas y
+          los modificadores activos. La app muestra la puntuación actual.
         </p>
 
         <div class="formula-block">
@@ -973,8 +1002,8 @@
         <p>
           Antes del audio y desde la ronda 2, cada jugador puede apostar como
           máximo un token. El temporizador de apuesta dura
-          <strong>10 segundos</strong>. El backend valida y consume el token
-          registrado; consulta en pantalla el valor y el riesgo de cada opción.
+          <strong>10 segundos</strong>. La app registra y consume el token;
+          consulta en pantalla el valor y el riesgo de cada opción.
         </p>
 
         <div class="tokens">
@@ -1042,8 +1071,8 @@
           <p>
             <strong>Solo disponibles desde la ronda 2.</strong> Se apuestan
             antes de escuchar, nunca después; máximo 1 token por jugador y
-            ronda. Una vez registrada, el backend consume la apuesta. El
-            resultado de puntos depende de la respuesta y del tipo de token.
+            ronda. Una vez registrada, la apuesta se consume. El resultado de
+            puntos depende de la respuesta y del tipo de token.
           </p>
         </div>
       </section>
@@ -1058,27 +1087,29 @@
         <h2 class="chapter-title">Reaction Cards</h2>
 
         <p class="lead">
-          Las Reaction Cards cambian el estado de la partida. <strong>No hay
-          inventario</strong>: la carta se usa en el acto o se descarta. Las
-          cartas con duración (MUTE, ALLIANCE, ARTIST HOLD…) se retiran al
-          terminar su efecto.
+          Las Reaction Cards cambian el estado de la partida.
+          <strong>No hay inventario</strong>: la carta se usa en el acto o se
+          descarta. Las cartas con duración (MUTE, ALLIANCE, ARTIST HOLD…) se
+          retiran al terminar su efecto.
         </p>
 
         <div class="tile-types-grid" style="margin-bottom: 24px">
           <div class="tile-type-card">
-            <div class="tile-type-name">💿 Vinilo (antes: tablero físico + GM)</div>
+            <div class="tile-type-name">
+              💿 Vinilo
+            </div>
             <p class="tile-type-effect">
-              El tablero físico indica cuándo tomar carta. El jugador la saca del
-              mazo físico y el GM la registra en la app apuntando al jugador
+              El tablero físico indica cuándo tomar carta. El jugador la saca
+              del mazo físico y el GM la registra en la app apuntando al jugador
               específico. La app aplica el efecto en el acto.
             </p>
           </div>
           <div class="tile-type-card">
-            <div class="tile-type-name">📡 Streaming (nuevo)</div>
+            <div class="tile-type-name">📡 Streaming</div>
             <p class="tile-type-effect">
-              La ruta decide: cada <strong>backstage</strong> en posiciones
-              3, 6, 9, 12, 15 y 18 revela una carta virtual del mazo backend.
-              El dueño es el ganador que cayó ahí. El GM la usa o la descarta;
+              La ruta decide: cada <strong>backstage</strong> en posiciones 3,
+              6, 9, 12, 15 y 18 revela una carta virtual del mazo. El dueño es
+              el ganador que cayó ahí. El GM la usa o la descarta;
               pasar de ronda también la descarta.
             </p>
           </div>
@@ -1139,8 +1170,8 @@
               <div class="card-info">
                 <div class="card-name">BAD REVIEW</div>
                 <p class="card-effect">
-                  Elige a un jugador rival. Ese jugador
-                  <strong>pierde 1 fan</strong> ahora mismo. Mínimo 0.
+                  Quien obtiene la carta <strong>pierde 1 fan</strong> ahora
+                  mismo. Mínimo 0.
                 </p>
               </div>
               <span class="card-tag tag-instant">Inmediato</span>
@@ -1276,9 +1307,9 @@
         <h2 class="chapter-title">Power Cards y combos</h2>
 
         <p class="lead">
-          Las Power Cards son cartas físicas con QR que se validan contra la
-          sesión activa. El inventario pertenece a esa partida: no lo trates
-          como guardado permanente entre sesiones.
+          Las Power Cards que guardes solo sirven para la partida en curso: al
+          terminar, se pierden. Cómo se obtiene la carta depende del modo elegido
+          al empezar.
         </p>
 
         <div class="callout purple">
@@ -1286,12 +1317,23 @@
             Hot Streak — Cómo conseguir una Power Card
           </div>
           <p>
-            Cuando el servidor detecta
-            <strong>3 aciertos consecutivos del mismo ganador</strong>, la app
-            muestra un aviso. El Game Master puede cerrarlo para abrir el lector
-            QR o saltar el escaneo. Sigue las indicaciones en pantalla para
-            asignar la carta al jugador y a esta sesión. Los códigos empiezan
-            por <strong>HITBACK_PC_</strong>.
+            Cuando un jugador encadena
+            <strong>3 aciertos consecutivos</strong>, la app muestra el aviso
+            de combo y, al pulsar el botón, se abre la carta obtenida según el
+            modo:
+          </p>
+          <p>
+            <strong>💿 Vinilo</strong>: se abre el lector QR. Escanea el QR
+            impreso en la carta física o salta el escaneo. La carta se asigna al
+            jugador y a esta partida.
+          </p>
+          <p>
+            <strong>📡 Streaming</strong>: no hay escáner. La app elige una
+            carta al azar de las disponibles y muestra un modal con su
+            emoji, nombre, descripción y efecto. Lee la carta, pulsa
+            <em>Entendido</em> y el efecto se aplica antes de pasar de ronda.
+            Será una carta inmediata (como LABEL FEE, que quita 1 punto) o una
+            carta que se guarda en el inventario para usar después.
           </p>
         </div>
 
@@ -1301,21 +1343,29 @@
             <div class="card-info">
               <div class="card-name">Efectos de Power Card</div>
               <p class="card-effect">
-                El catálogo puede incluir efectos inmediatos (por ejemplo, LABEL
-                FEE) y cartas que se guardan en el inventario. Consulta la
-                descripción y las opciones que presenta la app antes de activar
-                una carta.
+                Hay cartas de efecto inmediato (como LABEL FEE) y cartas que se
+                guardan para usar más tarde. Consulta lo que muestra la app antes
+                de activar una carta.
               </p>
             </div>
-            <span class="card-tag tag-duration">QR validado</span>
+            <span class="card-tag tag-duration">Inmediata o guardada</span>
           </div>
         </div>
 
         <p style="margin-top: 16px; font-size: 13px; color: var(--subtle)">
-          Si aparece un combo, el flujo de la app puede avanzar la posición del
-          jugador sin mostrar el aterrizaje World Tour. Las rutas tampoco se
-          guardan al cerrar o reiniciar la app.
+          Si aparece un combo, la posición del jugador puede avanzar sin
+          mostrar la parada World Tour en pantalla.
         </p>
+        <div class="callout">
+          <div class="callout-title">Solo 2 jugadores</div>
+          <p>
+            En este catálogo las cartas salen al azar entre REPLAY, FESTIVAL,
+            DOUBLE PLATINUM y LABEL FEE. Las cartas que necesitan otro jugador
+            (FEATURING, DUEL y ALLIANCE) solo se pueden jugar si hay
+            <strong>al menos 3 jugadores</strong>. Con 2 jugadores la app avisa,
+            descarta la carta y sigue con la siguiente ronda.
+          </p>
+        </div>
       </section>
 
       <hr />
@@ -1340,10 +1390,17 @@
         </h3>
         <p>
           Si un jugador lleva <strong>4 rondas seguidas sin ganar fans</strong>,
-          entra en modo B-SIDE. La app lo marca con un badge especial. En su
-          próxima respuesta correcta recibe
-          <strong>+1 fan bonus</strong> automáticamente. Sucede una sola vez —
-          el bonus desaparece al ganarlo.
+          entra en modo B-SIDE. La app lo muestra con un aviso. El +1 no se da
+          en ese momento: se queda <strong>guardado</strong> y se cobra cuando
+          ese jugador gane su próxima pregunta, sumándose a los puntos de esa
+          ronda (<strong>puntos de la pregunta + 1</strong>). El bonus se consume
+          una sola vez.
+        </p>
+        <p>
+          Si en una ronda alguien consigue un <strong>Hot Streak</strong>, el
+          B-SIDE de otros jugadores no se activa en esa ronda: sigue contando
+          sus derrotas y se activará en el siguiente turno si sigue sin anotar.
+          Así nunca aparecen dos eventos importantes a la vez.
         </p>
 
         <h3
@@ -1399,16 +1456,15 @@
             <li>
               <span aria-hidden="true"></span
               ><span
-                >La partida tiene como objetivo actual alcanzar
+                >La partida tiene como objetivo alcanzar
                 <strong>22 puntos</strong>.</span
               >
             </li>
             <li>
               <span aria-hidden="true"></span
               ><span
-                >La puntuación de la sesión la calcula el servidor. El World
-                Tour es una ruta local separada y no se usa como desempate ni
-                como bonus de llegada.</span
+                >Los puntos y el World Tour son progresos distintos: la ruta no
+                se usa como desempate ni da bonus al llegar.</span
               >
             </li>
             <li>
@@ -1429,7 +1485,7 @@
      11. REFERENCIA RÁPIDA
 ════════════════════════════════════════ -->
       <section class="chapter">
-        <div class="chapter-num">11 / Guía de backstage</div>
+        <div class="chapter-num">11 / Preguntas frecuentes</div>
         <h2 class="chapter-title">Resuelve cualquier parada</h2>
 
         <table class="rules-table">
@@ -1463,9 +1519,9 @@
             <tr>
               <td>Caigo en un backstage (📡 Streaming)</td>
               <td>
-                La app revela una Reaction Card para el ganador que cayó ahí.
-                Se usa en el acto o se descarta. Si no se usa, se pierde al
-                pasar de ronda.
+                La app revela una Reaction Card para el ganador que cayó ahí. Se
+                usa en el acto o se descarta. Si no se usa, se pierde al pasar
+                de ronda.
               </td>
             </tr>
             <tr>
@@ -1478,7 +1534,10 @@
             </tr>
             <tr>
               <td>Caigo en una casilla Rival Band</td>
-              <td>La app abre el flujo de duelo para elegir oponente.</td>
+              <td>
+                Si hay al menos 3 jugadores, la app abre el duelo para elegir
+                oponente. Con solo 2, avisa y sigue de ronda (no hay rival).
+              </td>
             </tr>
             <tr>
               <td>Caigo en una casilla Sold Out</td>
@@ -1507,14 +1566,13 @@
               <td>Llego al final de mi ruta World Tour</td>
               <td>
                 La posición final no termina por sí sola la partida; el objetivo
-                actual es llegar a 22 puntos.
+                es llegar a 22 puntos.
               </td>
             </tr>
             <tr>
               <td>Caigo en Record Deal</td>
               <td>
-                La división con dados está pendiente; actualmente continúa la
-                partida sin tirar dados.
+                La partida continúa con la siguiente ronda; no se tiran dados.
               </td>
             </tr>
           </tbody>
@@ -1534,7 +1592,7 @@
           text-transform: uppercase;
         "
       >
-        HITBACK · Manual de usuario actualizado · 22/10/2026
+        HITBACK · Manual de usuario
       </div>
     </section>
   </body>
