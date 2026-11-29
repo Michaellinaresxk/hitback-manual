@@ -571,8 +571,8 @@
             <div class="tile-type-emoji" aria-hidden="true"></div>
             <div class="tile-type-name">Record Deal</div>
             <p class="tile-type-effect">
-              Al caer aquí, la partida continúa con la siguiente ronda; no se
-              tiran dados.
+              Al caer aquí, la partida continúa con la siguiente ronda. No hay
+              dados en este juego.
             </p>
           </div>
         </div>
@@ -723,7 +723,7 @@
             En 📡 <strong>Streaming</strong>, los backstages aparecen en
             posiciones 3, 6, 9, 12, 15 y 18; en 💿 <strong>Vinilo</strong>, el
             tablero físico decide cuándo hay Reaction Card. Record Deal sigue a
-            la siguiente ronda sin tirar dados.
+            la siguiente ronda.
           </p>
         </div>
 
@@ -836,7 +836,7 @@
                 ganador cayó en backstage, la app muestra la carta revelada para
                 usarla o descartarla. En 💿 Vinilo, el GM registra la carta
                 física cuando corresponda. Record Deal sigue a la siguiente
-                ronda sin tirar dados. Si aparece un combo, sigue el aviso para
+                ronda. Si aparece un combo, sigue el aviso para
                 escanear una Power Card en 💿 Vinilo o ver la carta en 📡
                 Streaming.
               </p>
@@ -946,12 +946,12 @@
           <thead>
             <tr>
               <th>Tipo de pregunta</th>
-              <th>Fans base</th>
+              <th>Puntos base</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Fácil — canción o artista</td>
+              <td>Todas (canción, artista, década, año, letra o challenge)</td>
               <td
                 style="
                   color: var(--green);
@@ -959,35 +959,15 @@
                   font-weight: 700;
                 "
               >
-                +1 fan
-              </td>
-            </tr>
-            <tr>
-              <td>Medio — década o letra</td>
-              <td
-                style="
-                  color: var(--gold);
-                  font-family: 'DM Mono', monospace;
-                  font-weight: 700;
-                "
-              >
-                +2 fans
-              </td>
-            </tr>
-            <tr>
-              <td>Difícil — challenge</td>
-              <td
-                style="
-                  color: var(--accent);
-                  font-family: 'DM Mono', monospace;
-                  font-weight: 700;
-                "
-              >
-                +2 fans
+                +1 punto
               </td>
             </tr>
           </tbody>
         </table>
+        <p style="margin-top: 10px; color: var(--subtle); font-size: 13px">
+          No hay preguntas que valgan más: las apuestas y modificadores pueden
+          sumar puntos extra, pero la pregunta siempre vale 1.
+        </p>
       </section>
 
       <hr />
@@ -1115,7 +1095,13 @@
           </div>
         </div>
 
-        <p>La app ofrece efectos inmediatos y efectos que modifican rondas:</p>
+        <p>
+          Cada vez que aparece una Reaction Card, el modal muestra su
+          <strong>nombre, historia y el efecto real</strong> (qué se ganó, qué se
+          perdió y cuántos puntos, con los nombres de los jugadores). Esas
+          descripciones están en los archivos de idioma de la app (es / en / pl).
+          La app ofrece efectos inmediatos y efectos que modifican rondas:
+        </p>
 
         <!-- TIPO A -->
         <div class="cards-section">
@@ -1144,12 +1130,9 @@
               <div class="card-info">
                 <div class="card-name">COPYRIGHTS</div>
                 <p class="card-effect">
-                  El jugador objetivo pierde
-                  <strong
-                    >la mitad de los puntos ganados en la última ronda</strong
-                  >
-                  (redondeado hacia abajo). No transfiere esos puntos a quien la
-                  usa.
+                  Quien usa la carta <strong>roba los puntos de la última
+                  ronda</strong> al jugador que los ganó. Si no hubo puntos en
+                  esa ronda, la carta no tiene efecto.
                 </p>
               </div>
               <span class="card-tag tag-instant">Inmediato</span>
@@ -1170,7 +1153,7 @@
               <div class="card-info">
                 <div class="card-name">BAD REVIEW</div>
                 <p class="card-effect">
-                  Quien obtiene la carta <strong>pierde 1 fan</strong> ahora
+                  Quien obtiene la carta <strong>pierde 1 punto</strong> ahora
                   mismo. Mínimo 0.
                 </p>
               </div>
@@ -1181,8 +1164,9 @@
               <div class="card-info">
                 <div class="card-name">MANAGEMENT FEE</div>
                 <p class="card-effect">
-                  El jugador objetivo pierde <strong>1 punto</strong>. Este
-                  efecto no reduce su puntuación por debajo de cero.
+                  El <strong>current player</strong> (quien acaba de responder
+                  bien) pierde <strong>1 punto</strong>: su manager le cobró la
+                  comisión. No baja de cero.
                 </p>
               </div>
               <span class="card-tag tag-instant">Inmediato</span>
@@ -1204,22 +1188,22 @@
               <div class="card-info">
                 <div class="card-name">ALLIANCE</div>
                 <p class="card-effect">
-                  Elige a otro jugador. Durante <strong>3 rondas</strong>, si
-                  uno gana, el total se reparte entre ambos
-                  <strong>50/50</strong> (la mitad se redondea hacia abajo). La
-                  app gestiona la alianza activa.
+                  Pacto mutuo con otro jugador en la
+                  <strong>próxima ronda</strong>: si cualquiera de los dos
+                  responde bien, <strong>ambos ganan 1 punto</strong>. No hay
+                  50/50. Requiere al menos 3 jugadores.
                 </p>
               </div>
-              <span class="card-tag tag-duration">3 rondas</span>
+              <span class="card-tag tag-duration">1 ronda</span>
             </div>
             <div class="card-row">
               <div class="card-emoji-col" aria-hidden="true"></div>
               <div class="card-info">
                 <div class="card-name">FEATURING</div>
                 <p class="card-effect">
-                  Elige a otro jugador. Cuando se aplica el efecto, ambos
-                  reciben el <strong>total de puntos</strong> de esa ronda; no
-                  se divide entre ellos.
+                  El portador elige a otro jugador. Si ese jugador gana la
+                  ronda, el portador recibe <strong>los mismos puntos</strong>
+                  (100 % / 100 %); no se dividen. Requiere al menos 3 jugadores.
                 </p>
               </div>
               <span class="card-tag tag-duration">1 uso</span>
@@ -1243,8 +1227,10 @@
               <div class="card-info">
                 <div class="card-name">MUTE</div>
                 <p class="card-effect">
-                  Elige a un jugador rival. Ese jugador no puede responder
-                  durante <strong>1 ronda</strong>.
+                  <strong>Vinilo:</strong> el GM elige a quién congela.
+                  <strong>Streaming:</strong> siempre se mutea al current
+                  player. Ese jugador queda congelado y la app le salta su
+                  próximo turno.
                 </p>
               </div>
               <span class="card-tag tag-next">1 ronda</span>
@@ -1389,12 +1375,14 @@
           B-SIDE Comeback
         </h3>
         <p>
-          Si un jugador lleva <strong>4 rondas seguidas sin ganar fans</strong>,
+          Si un jugador lleva <strong>4 rondas seguidas sin ganar puntos</strong>,
           entra en modo B-SIDE. La app lo muestra con un aviso. El +1 no se da
           en ese momento: se queda <strong>guardado</strong> y se cobra cuando
           ese jugador gane su próxima pregunta, sumándose a los puntos de esa
           ronda (<strong>puntos de la pregunta + 1</strong>). El bonus se consume
-          una sola vez.
+          una sola vez. En <strong>Vinilo</strong>, además, el jugador toma una
+          Reaction Card del mazo físico como en un combo; en
+          <strong>Streaming</strong> solo recibe el +1, sin carta.
         </p>
         <p>
           Si en una ronda alguien consigue un <strong>Hot Streak</strong>, el
@@ -1413,12 +1401,12 @@
             color: var(--ink);
           "
         >
-          ALLIANCE — cómo funciona el reparto
+          ALLIANCE — pacto mutuo
         </h3>
         <p>
-          Cuando uno de los dos aliados gana, el total se distribuye
-          <strong>50/50 entre ambos</strong> durante 3 rondas. La app aplica el
-          reparto; no significa que cada aliado reciba el total completo.
+          En la próxima ronda, si responde bien <strong>uno cualquiera</strong>
+          de los dos aliados, <strong>ambos ganan 1 punto</strong>. No hay
+          50/50 ni decimales: todas las preguntas valen 1 punto.
         </p>
 
         <h3
@@ -1434,9 +1422,9 @@
           FEATURING — la diferencia con ALLIANCE
         </h3>
         <p>
-          Con FEATURING, el jugador elegido y el ganador reciben cada uno el
-          <strong>total de puntos</strong> de esa ronda. No se divide como en
-          ALLIANCE.
+          Con FEATURING, si el <strong>objetivo elegido</strong> gana la ronda,
+          el portador recibe <strong>los mismos puntos</strong> (100 % / 100
+          %). A diferencia de ALLIANCE, no basta con que acierte el portador.
         </p>
       </section>
 
@@ -1572,7 +1560,7 @@
             <tr>
               <td>Caigo en Record Deal</td>
               <td>
-                La partida continúa con la siguiente ronda; no se tiran dados.
+                La partida continúa con la siguiente ronda; no hay dados.
               </td>
             </tr>
           </tbody>
