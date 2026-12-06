@@ -104,9 +104,10 @@
 
         <p>
           Tu posición muestra cuánto has avanzado en la gira; los puntos miden
-          cómo te va en el juego. Son dos progresos distintos. El objetivo de la
-          partida es llegar a <strong>22 puntos</strong>: alcanzar la última
-          ciudad no termina por sí solo la partida.
+          cómo te va en el juego. Son dos progresos distintos, y cualquiera de
+          los dos puede cerrar la partida: se gana al llegar a
+          <strong>22 puntos</strong> o a la <strong>posición 21</strong> de la
+          ruta.
         </p>
 
         <div class="callout gold">
@@ -556,7 +557,8 @@
             <div class="tile-type-name">Rival Band</div>
             <p class="tile-type-effect">
               Con al menos 3 jugadores abre el flujo de <strong>duelo</strong>
-              para elegir oponente; con solo 2, avisa y sigue de ronda.
+              para elegir oponente. Con solo 2 no hay duelo: la partida sigue
+              de ronda sin aviso.
             </p>
           </div>
           <div class="tile-type-card">
@@ -718,8 +720,9 @@
           <div class="callout-title">Aterrizaje en una casilla especial</div>
           <p>
             Al avanzar, la app puede mostrar un modal con la ciudad, su historia
-            y el tipo de casilla. Rival Band abre el flujo de duelo y Sold Out
-            activa Double Platinum. Festival no dispara mecánica automática.
+            y el tipo de casilla. Rival Band abre el duelo si hay al menos 3
+            jugadores y Sold Out activa Double Platinum. Festival no dispara
+            mecánica automática.
             En 📡 <strong>Streaming</strong>, los backstages aparecen en
             posiciones 3, 6, 9, 12, 15 y 18; en 💿 <strong>Vinilo</strong>, el
             tablero físico decide cuándo hay Reaction Card. Record Deal sigue a
@@ -732,11 +735,10 @@
           <p>
             Ganar una ronda suma puntos y mueve tu posición en la ruta; son dos
             progresos relacionados con acciones de juego, pero no son la misma
-            cosa. La llegada del World Tour
-            <strong>no finaliza por sí sola la partida</strong>: el objetivo de
-            la sesión es alcanzar 22 puntos. Si nadie gana una ronda, nadie
-            avanza. Al llegar al final de la ruta, la posición queda en la
-            llegada.
+            cosa, pero las dos cuentan para ganar: termina quien llega a 22
+            puntos o a la posición 21. Si nadie gana una ronda, nadie avanza.
+            Al llegar al final de la ruta, la posición queda en la llegada y la
+            partida se cierra.
           </p>
           <p>
             Nota: si la app muestra el aviso de combo, la posición del ganador
@@ -782,8 +784,8 @@
               <p class="step-text">
                 La app obtiene la siguiente canción y pregunta. Desde la
                 <strong>ronda 2</strong>, cada jugador puede apostar como máximo
-                un token antes de escuchar. El temporizador de apuesta es de 10
-                segundos; la app registra y consume el token.
+                un token antes de escuchar. No hay cuenta atrás: el GM confirma
+                cuándo se cierra la apuesta. La app registra y consume el token.
               </p>
             </div>
           </div>
@@ -820,8 +822,9 @@
               <p class="step-text">
                 En una ronda normal, solo el ganador avanza
                 <strong>una posición</strong> en su ruta. La app muestra el
-                aterrizaje. Rival Band abre el duelo; Sold Out activa Double
-                Platinum para la siguiente resolución de ronda.
+                aterrizaje. Rival Band abre el duelo si hay al menos 3
+                jugadores; Sold Out activa Double Platinum para la siguiente
+                resolución de ronda.
               </p>
             </div>
           </div>
@@ -884,7 +887,7 @@
             <div class="flow-item">
               <span class="flow-arrow">→</span
               ><span class="flow-text"
-                ><strong>Rival Band</strong> → duelo ·
+                ><strong>Rival Band</strong> → duelo (3+ jugadores) ·
                 <strong>Sold Out</strong> → Double Platinum ·
                 <strong>Backstage (Streaming)</strong> → carta revelada, usar o
                 descartar</span
@@ -981,9 +984,8 @@
 
         <p>
           Antes del audio y desde la ronda 2, cada jugador puede apostar como
-          máximo un token. El temporizador de apuesta dura
-          <strong>10 segundos</strong>. La app registra y consume el token;
-          consulta en pantalla el valor y el riesgo de cada opción.
+          máximo un token. No hay cuenta atrás: el GM decide cuándo cerrar la
+          apuesta. La app registra y consume el token.
         </p>
 
         <div class="tokens">
@@ -999,10 +1001,9 @@
               <span style="color: var(--green)">+1</span>
             </div>
             <div class="token-info">
-              <div class="token-name">Fan Token</div>
+              <div class="token-name">Token +1</div>
               <p class="token-desc">
-                Consulta en la app el valor y las condiciones de este token
-                antes de confirmarlo.
+                Suma 1 punto extra si el jugador acierta la pregunta.
               </p>
             </div>
           </div>
@@ -1018,10 +1019,9 @@
               <span style="color: var(--blue)">+2</span>
             </div>
             <div class="token-info">
-              <div class="token-name">Doble Token</div>
+              <div class="token-name">Token +2</div>
               <p class="token-desc">
-                Consulta en la app el valor y las condiciones de este token
-                antes de confirmarlo.
+                Suma 2 puntos extra si el jugador acierta la pregunta.
               </p>
             </div>
           </div>
@@ -1034,13 +1034,12 @@
                 background: #fff5f5;
               "
             >
-              <span style="color: var(--accent)">−3</span>
+              <span style="color: var(--accent)">+3</span>
             </div>
             <div class="token-info">
-              <div class="token-name">Risk Token</div>
+              <div class="token-name">Token +3</div>
               <p class="token-desc">
-                Es una apuesta de riesgo. La app muestra las condiciones
-                aplicables antes de confirmar la apuesta.
+                Suma 3 puntos extra si el jugador acierta la pregunta.
               </p>
             </div>
           </div>
@@ -1051,8 +1050,9 @@
           <p>
             <strong>Solo disponibles desde la ronda 2.</strong> Se apuestan
             antes de escuchar, nunca después; máximo 1 token por jugador y
-            ronda. Una vez registrada, la apuesta se consume. El resultado de
-            puntos depende de la respuesta y del tipo de token.
+            ronda. Una vez registrada, la apuesta se consume. Si nadie acierta,
+            el token también se consume y no se suman puntos; nunca hay puntas
+            negativas por apostar.
           </p>
         </div>
       </section>
@@ -1142,8 +1142,9 @@
               <div class="card-info">
                 <div class="card-name">SOLD OUT</div>
                 <p class="card-effect">
-                  <strong>+1 punto</strong> para el jugador seleccionado. Es
-                  distinta de la casilla Sold Out del World Tour.
+                  <strong>+1 punto</strong> para quien obtiene la carta. No se
+                  elige objetivo; es distinta de la casilla Sold Out del World
+                  Tour.
                 </p>
               </div>
               <span class="card-tag tag-instant">Inmediato</span>
@@ -1241,7 +1242,7 @@
                 <div class="card-name">STOP-BLAST</div>
                 <p class="card-effect">
                   Bloquea a los demás jugadores durante
-                  <strong>1 ronda</strong>; el jugador seleccionado es el único
+                  <strong>1 ronda</strong>; quien obtiene la carta es el único
                   que puede responder.
                 </p>
               </div>
@@ -1253,7 +1254,8 @@
                 <div class="card-name">DUEL</div>
                 <p class="card-effect">
                   Abre un duelo <strong>1 contra 1</strong> para la siguiente
-                  ronda.
+                  ronda: solo los dos duelistas pueden responder. Requiere al
+                  menos 3 jugadores.
                 </p>
               </div>
               <span class="card-tag tag-next">1 ronda</span>
@@ -1343,13 +1345,15 @@
           mostrar la parada World Tour en pantalla.
         </p>
         <div class="callout">
-          <div class="callout-title">Solo 2 jugadores</div>
+          <div class="callout-title">Catálogo y mínimo de jugadores</div>
           <p>
-            En este catálogo las cartas salen al azar entre REPLAY, FESTIVAL,
-            DOUBLE PLATINUM y LABEL FEE. Las cartas que necesitan otro jugador
-            (FEATURING, DUEL y ALLIANCE) solo se pueden jugar si hay
-            <strong>al menos 3 jugadores</strong>. Con 2 jugadores la app avisa,
-            descarta la carta y sigue con la siguiente ronda.
+            El catálogo de Power Cards tiene cuatro cartas: REPLAY, FESTIVAL,
+            DOUBLE PLATINUM y LABEL FEE; ninguna necesita compañero. Las que
+            necesitan otro jugador son <strong>Reaction Cards</strong>
+            (FEATURING, DUEL y ALLIANCE): solo se activan con
+            <strong>al menos 3 jugadores</strong>. Con 2 aparecen deshabilitadas
+            en el selector y el modal explica por qué; en Streaming no se
+            reparten.
           </p>
         </div>
       </section>
@@ -1444,8 +1448,9 @@
             <li>
               <span aria-hidden="true"></span
               ><span
-                >La partida tiene como objetivo alcanzar
-                <strong>22 puntos</strong>.</span
+                >La partida termina cuando alguien alcanza
+                <strong>22 puntos</strong> o llega a la
+                <strong>posición 21</strong> de su ruta.</span
               >
             </li>
             <li>
@@ -1458,9 +1463,8 @@
             <li>
               <span aria-hidden="true"></span
               ><span
-                >Al llegar al objetivo de puntos, la app cierra la partida y
-                señala el resultado. Llegar a la posición final del World Tour
-                por sí solo no termina la sesión.</span
+                >Al llegar a 22 puntos o a la posición 21, la app cierra la
+                partida y señala el resultado.</span
               >
             </li>
           </ul>
@@ -1524,7 +1528,8 @@
               <td>Caigo en una casilla Rival Band</td>
               <td>
                 Si hay al menos 3 jugadores, la app abre el duelo para elegir
-                oponente. Con solo 2, avisa y sigue de ronda (no hay rival).
+                oponente. Con solo 2 no hay rival: no hay duelo ni aviso y la
+                partida sigue de ronda.
               </td>
             </tr>
             <tr>
@@ -1553,8 +1558,7 @@
             <tr>
               <td>Llego al final de mi ruta World Tour</td>
               <td>
-                La posición final no termina por sí sola la partida; el objetivo
-                es llegar a 22 puntos.
+                La posición 21 cierra la partida, igual que llegar a 22 puntos.
               </td>
             </tr>
             <tr>
